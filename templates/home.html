@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Website</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <nav class="navbar">
+    <a href="/">Home</a>
+    <a href="/about">About</a>
+    <a href="/contact">Contact</a>
+</nav>
+
+<div class="card">
+    <h1>Hello 👋</h1>
+    <p>Welcome to my professional Flask website.</p>
+</div>
+
+    <a href="/about">About</a> | <a href="/contact">Contact</a>
+    <img src="{{ url_for('static', filename='images/a.webp') }}" class="profile-img" alt="My Image" width="300">
+
+
+</body>
+
+</html>
